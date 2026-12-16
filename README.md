@@ -21,7 +21,10 @@ My internship tasks and project work will be uploaded here.
 
 ## Goal
 To improve my data analytics skills through practical projects and hands-on learning.
-# Student Performance Analysis Using Exploratory Data Analysis (EDA)
+
+
+
+#1.Student Performance Analysis Using Exploratory Data Analysis (EDA)
 
 ## Project Overview
 
@@ -122,3 +125,50 @@ The project demonstrates how EDA helps transform raw data into useful informatio
 
 **Internship:** CodeAlpha – Data Analytics Internship  
 **Task:** Task 2 – Exploratory Data Analysis (EDA)
+
+
+#2.Retail Sales Data Visualization Using Python
+
+## Project Overview
+This project focuses on analyzing and visualizing retail sales data to identify meaningful patterns, trends, and business insights. The main objective is to transform raw sales data into clear and informative visual representations that make business performance easier to understand.
+
+The project uses a retail Superstore dataset containing information about sales, profits, product categories, regions, quantities, discounts, and order dates.
+
+## Objectives
+- Explore and understand the retail sales dataset.
+- Analyze sales performance across different product categories.
+- Compare sales across different geographical regions.
+- Identify the top 10 products based on total sales.
+- Examine monthly sales trends.
+- Understand the relationship between sales and profit.
+- Discover correlations between numerical variables.
+
+## Tools and Technologies
+- **Python:** Programming language used for data analysis.
+- **Google Colab:** Cloud-based environment for writing and executing Python code.
+- **Pandas:** Used for loading, cleaning, grouping, and analyzing data.
+- **NumPy:** Used for numerical operations.
+- **Matplotlib:** Used to create charts and graphs.
+- **Seaborn:** Used for statistical visualizations and correlation heatmaps.
+
+## Visualizations Implemented
+1. Bar Chart – Sales by Category.
+2. Pie Chart – Sales Distribution.
+3. Line Chart – Monthly Sales Trend.
+4. Histogram – Sales Distribution.
+5. Scatter Plot – Sales vs Profit.
+6. Bar Chart – Regional Sales Comparison.
+7. Horizontal Bar Chart – Top 10 Products by Sales.
+8. Heatmap – Correlation Between Numerical Variables.
+
+## Expected Outcomes
+This project helps identify important sales patterns, compare product and regional performance, understand profit relationships, and present business data in an understandable visual format.
+
+## Learning Outcomes
+Through this task, I gained practical experience in Python data visualization, data grouping, chart creation, interpreting graphical results, and communicating insights from real-world datasets.
+
+## Conclusion
+Data visualization plays an important role in data analytics by converting complex datasets into meaningful visual information. This project demonstrates how Python visualization libraries can help explore retail sales data and support data-driven business decisions.
+
+**Internship:** CodeAlpha – Data Analytics Internship  
+**Task:** Task 3 – Data Visualization
