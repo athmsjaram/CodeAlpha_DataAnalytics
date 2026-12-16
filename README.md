@@ -24,7 +24,7 @@ To improve my data analytics skills through practical projects and hands-on lear
 
 
 
-#1.Student Performance Analysis Using Exploratory Data Analysis (EDA)
+###1.Student Performance Analysis Using Exploratory Data Analysis (EDA)
 
 ## Project Overview
 
@@ -127,7 +127,7 @@ The project demonstrates how EDA helps transform raw data into useful informatio
 **Task:** Task 2 – Exploratory Data Analysis (EDA)
 
 
-#2.Retail Sales Data Visualization Using Python
+###2.Retail Sales Data Visualization Using Python
 
 ## Project Overview
 This project focuses on analyzing and visualizing retail sales data to identify meaningful patterns, trends, and business insights. The main objective is to transform raw sales data into clear and informative visual representations that make business performance easier to understand.
